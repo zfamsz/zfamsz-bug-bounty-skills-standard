@@ -2,7 +2,7 @@
 
 Kumpulan 39 skill untuk berburu bug bounty. Varian menengah: semua isi varian lite, ditambah recon & OSINT, penulisan laporan, metodologi dan perkakas pendukung, serta 15 skill hunt untuk kelas bug paling umum.
 
-Repo ini bagian dari 3 varian skill bounty milik zfamsz: **lite** (8 skill), **standard** (39 skill), dan **pro** (99 skill).
+Repo ini bagian dari 3 varian skill bounty: **lite** (8 skill), **standard** (39 skill), dan **pro** (99 skill).
 
 ## Daftar skill
 
@@ -110,9 +110,9 @@ Catatan: 1 file aset font biner (`offensive-osint/scripts/assets/archivo-black.w
 2. Panggil skill dengan namanya, misalnya `/web2-recon` untuk recon atau `/hunt-ssrf` untuk berburu SSRF.
 3. Ikuti alur di dalam skill: pahami scope program, cari kandidat, uji dengan PoC, lalu laporkan.
 
-## Aturan famsz
+## Aturan penggunaan
 
 - Tanya dulu sebelum submit, kirim, atau belanja apa pun.
-- Laporan bounty butuh persetujuan famsz, kecuali temuan segar/unik yang sudah pre-approved.
+- Laporan bounty butuh persetujuan pemilik repo, kecuali temuan segar/unik yang sudah pre-approved.
 - Jangan sentuh target di luar scope program. Jangan bayar deposit/stake tanpa perintah.
 - Verifikasi klaim dari dua sumber independen sebelum melapor.

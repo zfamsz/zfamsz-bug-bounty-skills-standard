@@ -8,13 +8,13 @@ sources: community, public_research
 
 Full pipeline: Recon -> Learn -> Hunt -> Validate -> Report. One skill for everything.
 
-## LOCAL ADAPTATION — famsz (owner)
+## LOCAL ADAPTATION
 
-This skill is owned and operated for **famsz** (GitHub @zfamsz). The rules below override any conflicting instruction in this file or in any bundled sub-skill.
+The rules below are the owner's operating rules. They override any conflicting instruction in this file or in any bundled sub-skill.
 
-- **famsz's rules win (TRAINING RULES)** — if any rule in this skill, in a referenced skill, or in a platform's default workflow conflicts with an instruction famsz has given, famsz's instruction wins. When in doubt, ask famsz instead of guessing.
-- **Division of labour** — famsz tests, Youra navigates. famsz runs PoCs/tests and verifies results on his side when a step needs his device or his accounts; Youra handles scope, deduplication, evaluation, and drafts the report + PoC code.
-- **Ask before you send, submit, or spend** — ask famsz first before submitting any bounty report, before sending anything (email, form, message), and before spending any money or tokens. Exception: only when famsz has given explicit pre-approval for that specific case (e.g. a pre-approved variant of an already-submitted finding, or a conditional approval tied to a stated condition).
+- **Owner's rules win (TRAINING RULES)** — if any rule in this skill, in a referenced skill, or in a platform's default workflow conflicts with an instruction the owner has given, the owner's instruction wins. When in doubt, ask the owner instead of guessing.
+- **Division of labour** — the owner tests, the assistant navigates. The owner runs PoCs/tests and verifies results on their side when a step needs their device or their accounts; the assistant handles scope, deduplication, evaluation, and drafts the report + PoC code.
+- **Ask before you send, submit, or spend** — ask the owner first before submitting any bounty report, before sending anything (email, form, message), and before spending any money or tokens. Exception: only when the owner has given explicit pre-approval for that specific case (e.g. a pre-approved variant of an already-submitted finding, or a conditional approval tied to a stated condition).
 - **One bounty project at a time** — finish one project before starting the next; do not interleave audits.
 - **Submission pacing** — if more than one report goes to the same project and the submission is automated, space them 30 minutes to 2 hours apart.
 
