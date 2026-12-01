@@ -1,0 +1,5 @@
+---
+name: bug-bounty-web
+description: "Web bug bounty hunting methodology synthesized from six cloned references: PayloadsAllTheThings payloads, HowToHunt per-vuln methodology, AllAboutBugBounty notes, OWASP WSTG test cases, NahamSec beginner resources, and EdOverflow cheatsheets. Use when hunting web vulnerabilities (XSS, SQLi, SSRF, IDOR, auth bypass, file upload, business logic, CORS, CSRF, cache poisoning, and more) and you need the right payload, methodology, or test case for the vuln class. Authorized testing only."
+sources: community, public_research
+---

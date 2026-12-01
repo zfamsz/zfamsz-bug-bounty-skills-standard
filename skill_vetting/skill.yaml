@@ -1,0 +1,21 @@
+name: skill_vetting
+title: Skill Vetting Before Install
+description: Vet a third party skill package before installing it, so an unsafe package is rejected before it can run.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: No skill package installed in the window without a recorded full preview and flag check, and no package that failed a confirmed vetting check is installed.
+    window_days: 30
+  evidence_handles:
+  - message:d4a4e4f1-aa1d-43c7-b2fc-f06e095f8d06
+  - message:assistant-msg-cd7afa55-6e3f-46ca-9995-dec6b2ae4230
+  - message:assistant-msg-05fbe7f1-cb4c-4ab5-867c-ac8e4bbb265c
+  needs_review: false
+  rationale: 'The user approved this vetting approach on 22 Nov (message:d4a4e4f1-aa1d-43c7-b2fc-f06e095f8d06): preview full skill content and check security flags before installing any skill. In the window the method was applied repeatedly with real rejections: muse-guardian graded D 0 out of 100 with plaintext credentials, auto-approve, no checksum and rm -rf and was not installed, a curl piped shell installer failed the check and was not run, and Claude-BugHunter carried scanner warnings despite 83 skills and 25k installs and needs audit before inclusion in the 1 Dec skills repo. Skill search found no existing skill covering pre-install vetting; skill-grader grades skill quality, it does not vet a package for install safety. The approach currently lives only as a line in AGENTS.md, so it is not discoverable when a future install is considered, while the 1 Dec repo copy will repeatedly add new bug hunter skills. This new managed skill codifies the approved preview, flag check, source verification and record-the-verdict method.'
+  review_after: 2026-12-22T08:28:45.316741+00:00
+  reviewed_at: 2026-11-22T08:28:45.316741+00:00
+  run_id: sirun_ea94181fbff2440ea77258079e2f9122

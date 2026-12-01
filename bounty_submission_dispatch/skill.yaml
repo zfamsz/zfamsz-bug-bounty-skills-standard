@@ -1,0 +1,22 @@
+name: bounty_submission_dispatch
+title: Bounty Submission Dispatch
+description: Ask before sending or holding a ready bug bounty report, space automated reports to one project, and record each send so the next one respects the gap.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - msg 0d3efcbe
+  - 1a1ef2c211b83cdc
+  - 1a1eec8d06638552
+  - 1a1eec91d6275a7f
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: No ready bounty report in the window is sent or held without user approval outside a standing direct-send authorization, and no two automated reports to the same project are sent less than 30 minutes apart.
+    window_days: 30
+  needs_review: false
+  rationale: Mirage A2 was held on a Gmail rate limit without asking the user, prompting the user correction in msg 0d3efcbe to ask before sending or holding a ready report, and Morpheus F1 and F2 went to the same project one minute apart before the user set a 30 minute to 2 hour gap for automated reports to one project. I read report-writing and triage-validation and neither codifies ask-before-send, ask-before-hold, or pacing between reports to one project, so the rules lived only in chat memory and were missed in live work. This new managed skill codifies both rules with the standing direct-send exception for fresh, good, most-unique findings and a send record to enforce the gap. The HackenProof and 100milionseek connector docs already cover their unverified API and key rotation, so no connector change is proposed.
+  review_after: 2026-12-19T08:47:22.848715+00:00
+  reviewed_at: 2026-11-19T08:47:22.848715+00:00
+  run_id: sirun_695ab891d73b4decb8966590938d0149

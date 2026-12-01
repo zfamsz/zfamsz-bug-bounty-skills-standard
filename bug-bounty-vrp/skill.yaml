@@ -1,0 +1,5 @@
+---
+name: bug-bounty-vrp
+description: "Read a target vulnerability disclosure or bug bounty program rules live from the program's own website before any testing. Use at the start of every engagement: confirm the program exists, its in-scope and out-of-scope assets, bounty table, rules of engagement, disclosure policy, safe harbor, and submission requirements. Never invent program rules and never test outside the published scope."
+sources: community, public_research
+---

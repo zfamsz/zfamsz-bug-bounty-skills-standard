@@ -1,0 +1,5 @@
+name: "hunt-csrf"
+title: "Hunt CSRF"
+description: "Hunting skill for csrf vulnerabilities. Built from 15 public bug bounty reports including modern variants \u2014 SameSite=Lax sibling-subdomain bypass (Argo CD CVE-2024-22424), GraphQL mutations-via-GET (GitLab $3,370), framework-wide CSRF middleware disabled (Stripe Dashboard $5,000), path-traversal CSRF-token bypass (GitHub Enterprise CVE-2022-23732 $10k), Origin-omission bypass (TikTok $2,500), OAuth-state null-byte (Streamlabs), WebSocket CSRF / CSWSH (Coda), default-SameSite email-change \u2192 ATO (YoYo Games $400), social-account-link CSRF (HackerOne), JSON-CSRF via text/plain on email-change (TikTok $500). Use when hunting modern CSRF \u2014 heavy emphasis on chain-to-ATO patterns."
+category: "Work and knowledge"
+include_in_prompt: false

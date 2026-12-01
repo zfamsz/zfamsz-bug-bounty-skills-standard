@@ -1,0 +1,5 @@
+---
+name: cti-domain-research
+description: "Search for threat intelligence, CVEs, malware analysis, breach reports, and security research across 595 curated security domains in 4 authority tiers (BleepingComputer, Hacker News, Krebs, Unit42, Talos, CISA, Mandiant, Rapid7, Securelist, etc.). Use this skill whenever the user asks to: research a CVE or vulnerability, find what security vendors are saying about a threat actor or malware family, search security blogs, look up threat intelligence on a topic, find recent breach or ransomware reports, collect CTI for a MITRE technique, or any domain-scoped web research request in a security context. Triggers for phrases like \"search security sources\", \"find threat intel on X\", \"what are vendors saying about Y\", \"research CVE-XXXX\", \"look up malware Z\", \"collect CTI\", or any domain-scoped web research request in a security context."
+sources: community, public_research
+---

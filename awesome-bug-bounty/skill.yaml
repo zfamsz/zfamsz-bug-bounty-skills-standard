@@ -1,0 +1,5 @@
+---
+name: awesome-bug-bounty
+description: "Use when doing bug bounty hunting, vulnerability research, security report writing or analysis, payload or WAF-bypass selection, business logic, IDOR, race, or API testing, recon methodology, or tool choice. Distilled bug bounty knowledge base with per-vuln hunt focus, payload cheat sheets, business logic playbooks, methodology, and tool-choice matrix. Authorized testing only."
+sources: community, public_research
+---

@@ -1,0 +1,5 @@
+---
+name: agentic-bug-hunter
+description: "Agentic-Bug-Hunter repo master bug bounty workflow: recon, pre-hunt learning, vulnerability hunting (IDOR, SSRF, XSS, auth bypass, SQLi, GraphQL, cloud misconfig, ATO chains, LLM and AI security), bug chaining, and reporting (7-Question Gate, CVSS 3.1, PoC generation). Distinct repo version of the master workflow; the installed bug-bounty skill is a different version from another repo. Use for ANY bug bounty task."
+sources: community, public_research
+---

@@ -1,0 +1,5 @@
+name: "hunt-rce"
+title: "Hunt RCE"
+description: "Hunting skill for rce vulnerabilities. Built from 67 public bug bounty reports. Use when hunting rce on any target."
+category: "Work and knowledge"
+include_in_prompt: false

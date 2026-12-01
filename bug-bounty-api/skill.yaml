@@ -1,0 +1,5 @@
+---
+name: bug-bounty-api
+description: "API bug bounty hunting from two cloned references: OWASP API Security (API Security Top 10) and the HowToHunt API Testing folder. Use when testing REST, GraphQL, or other APIs for broken object-level authorization, broken authentication, excessive data exposure, mass assignment, hidden functionality, and API-specific logic flaws. Authorized testing only."
+sources: community, public_research
+---

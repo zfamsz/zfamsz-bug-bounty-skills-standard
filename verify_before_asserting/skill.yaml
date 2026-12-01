@@ -1,0 +1,23 @@
+name: verify_before_asserting
+title: Verify Before You Assert
+description: Check a live claim from a second independent source and verify delivery or a procedure before you state it as fact.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: No status, delivery, or procedure claim in the window is corrected by the user for a missing live second source, an unverified delivery, or an unchecked official procedure.
+    window_days: 30
+  evidence_handles:
+  - message:63eecfe8
+  - message:4d1b8eb4
+  - message:assistant-msg-c69288e2
+  - message:022544e3
+  - message:assistant-msg-259e90c0
+  needs_review: false
+  rationale: In the 24 hour window the user corrected four assertions that rested on one stale or unchecked source. Maple audits in the repository were missed (message:4d1b8eb4), a Relay reply arrived seconds after a no reply check (message:63eecfe8), Dokimo delivery was claimed before the failure notices were seen (message:assistant-msg-c69288e2), and a Telegram username procedure was advised without checking official docs (message:022544e3). A delegated agent also picked closed programs from stale data (message:assistant-msg-259e90c0). Skill search found no skill covering dual source live checks, delivery verification, or official procedure checks. Bounty submission dispatch covers approval, pacing, and recording only, and evidence hygiene covers PoC redaction only. AGENTS.md holds two of the specific lessons but not the general method, and it is not discoverable by skill search. This skill codifies the general method so a later task with different details follows it.
+  review_after: 2026-12-24T08:28:45.528158+00:00
+  reviewed_at: 2026-11-24T08:28:45.528158+00:00
+  run_id: sirun_608d4673147f44319f008f733994dd3f

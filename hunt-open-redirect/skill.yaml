@@ -1,0 +1,5 @@
+name: "hunt-open-redirect"
+title: "Hunt Open Redirect"
+description: "Hunt Open Redirect \u2014 all types including low-impact, chained to OAuth token theft \u2192 ATO, phishing chains. URL parameter manipulation, JavaScript redirect, meta refresh, header injection. Use when hunting redirect bugs or building ATO chains."
+category: "Work and knowledge"
+include_in_prompt: false

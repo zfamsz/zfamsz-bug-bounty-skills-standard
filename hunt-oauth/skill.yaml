@@ -1,0 +1,5 @@
+name: "hunt-oauth"
+title: "Hunt OAuth"
+description: "Hunting skill for oauth vulnerabilities. Built from 19 public bug bounty reports. Use when hunting oauth on any target."
+category: "Work and knowledge"
+include_in_prompt: false

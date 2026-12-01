@@ -1,0 +1,5 @@
+name: "hunt-xss"
+title: "Hunt XSS"
+description: "Hunting skill for xss vulnerabilities. Built from 174 public bug bounty reports. Use when hunting xss on any target. For markup injection that reflects raw HTML but does NOT execute JavaScript (no `<script>`/event-handler execution), see hunt-html-injection \u2014 escalate here once script execution is possible."
+category: "Work and knowledge"
+include_in_prompt: false
