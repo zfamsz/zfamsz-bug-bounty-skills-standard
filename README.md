@@ -1,12 +1,12 @@
 # Bug Bounty Skills — Standard
 
-Kumpulan 39 skill untuk berburu bug bounty. Varian menengah: semua isi varian lite, ditambah recon & OSINT, penulisan laporan, metodologi dan perkakas pendukung, serta 15 skill hunt untuk kelas bug paling umum.
+A collection of 39 skills for hunting bug bounties. The medium variant: everything in the lite variant, plus recon & OSINT, report writing, methodology and supporting tools, and 15 hunt skills for the most common bug classes.
 
-Repo ini bagian dari 3 varian skill bounty: **lite** (8 skill), **standard** (39 skill), dan **pro** (99 skill).
+This repo is part of 3 bounty skill variants: **lite** (8 skills), **standard** (39 skills), and **pro** (99 skills).
 
-## Daftar skill
+## Skill list
 
-### Inti (8, sama seperti varian lite)
+### Core (8, same as the lite variant)
 
 - `bounty_submission_dispatch`
 - `bug-bounty`
@@ -26,13 +26,13 @@ Repo ini bagian dari 3 varian skill bounty: **lite** (8 skill), **standard** (39
 - `recon-scope-triage`
 - `web2-recon`
 
-### Penulisan laporan (3)
+### Report writing (3)
 
 - `bugcrowd-reporting`
 - `redteam-report-template`
 - `report-writing`
 
-### Metodologi & perkakas (7)
+### Methodology & tools (7)
 
 - `agentic-bug-hunter`
 - `awesome-bug-bounty`
@@ -42,7 +42,7 @@ Repo ini bagian dari 3 varian skill bounty: **lite** (8 skill), **standard** (39
 - `nucleifuzzer`
 - `skill_vetting`
 
-### Hunt inti (15 kelas bug paling umum)
+### Core hunts (15 most common bug classes)
 
 - `hunt-auth-bypass`
 - `hunt-csrf`
@@ -60,7 +60,7 @@ Repo ini bagian dari 3 varian skill bounty: **lite** (8 skill), **standard** (39
 - `hunt-ssti`
 - `hunt-xss`
 
-### Semua folder skill (39)
+### All skill folders (39)
 
 - `agentic-bug-hunter`
 - `awesome-bug-bounty`
@@ -102,17 +102,17 @@ Repo ini bagian dari 3 varian skill bounty: **lite** (8 skill), **standard** (39
 - `verify_before_asserting`
 - `web2-recon`
 
-Catatan: 1 file aset font biner (`offensive-osint/scripts/assets/archivo-black.woff2`) tidak disertakan karena format snapshot GitHub hanya menerima file teks UTF-8. Fungsi skill tidak terpengaruh — file itu hanya font tampilan dashboard lokal.
+Note: 1 binary font asset (`offensive-osint/scripts/assets/archivo-black.woff2`) is not included because the GitHub snapshot format only accepts UTF-8 text files. Skill functionality is unaffected — that file is only a font for the local dashboard display.
 
-## Cara pakai
+## How to use
 
-1. Salin folder skill yang dibutuhkan ke folder skill agen yang kamu pakai (misalnya `~/.claude/skills/`).
-2. Panggil skill dengan namanya, misalnya `/web2-recon` untuk recon atau `/hunt-ssrf` untuk berburu SSRF.
-3. Ikuti alur di dalam skill: pahami scope program, cari kandidat, uji dengan PoC, lalu laporkan.
+1. Copy the skill folders you need into your agent's skill folder (for example `~/.claude/skills/`).
+2. Call a skill by its name, for example `/web2-recon` for recon or `/hunt-ssrf` for hunting SSRF.
+3. Follow the flow inside the skill: understand the program scope, find candidates, test with a PoC, then report.
 
-## Aturan penggunaan
+## Usage rules
 
-- Tanya dulu sebelum submit, kirim, atau belanja apa pun.
-- Laporan bounty butuh persetujuan pemilik repo, kecuali temuan segar/unik yang sudah pre-approved.
-- Jangan sentuh target di luar scope program. Jangan bayar deposit/stake tanpa perintah.
-- Verifikasi klaim dari dua sumber independen sebelum melapor.
+- Ask first before submitting, sending, or spending anything.
+- Bounty reports need the repo owner's approval, except fresh/unique findings that are already pre-approved.
+- Don't touch targets outside the program scope. Don't pay deposits/stakes without instruction.
+- Verify claims from two independent sources before reporting.
